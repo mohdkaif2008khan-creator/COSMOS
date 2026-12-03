@@ -1,5 +1,5 @@
 const http = require('http'), fs = require('fs'), path = require('path');
-const ROOT = path.join(__dirname, 'public');
+const ROOT = __dirname;
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
   '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
