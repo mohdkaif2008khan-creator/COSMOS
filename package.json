@@ -1,0 +1,8 @@
+{
+  "name": "cosmos-4k",
+  "version": "1.0.0",
+  "description": "COSMOS 4K - Solar System explorer by Mohd Kaif Khan",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
